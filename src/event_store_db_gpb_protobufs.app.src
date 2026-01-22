@@ -7,5 +7,5 @@
               {include_files,["CHANGELOG.md","EventStore/LICENSE.md",
                               "EventStore/src/Protos/Grpc","src","include"]},
               {links,[{"GitHub",
-                       "https://github.com/NFIBrokerage/event_store_db_gpb_protobufs"}]},
+                       "https://github.com/CuatroElixir/event_store_db_gpb_protobufs"}]},
               {doc,"doc"}]}.
