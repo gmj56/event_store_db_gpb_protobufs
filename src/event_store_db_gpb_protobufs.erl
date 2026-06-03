@@ -2,7 +2,7 @@
 -export([version/0, commit_hash/0]).
 
 version() ->
-  {23, 10, 0}.
+  {26, 1, 0}.
 
 commit_hash() ->
-  "8660912b8298fa0e9c5b5fbe9d6dcecfdcbe324f".
+  "3b0bcc80c57d63c8f7a136e2a6ecd460d992aa8f".
